@@ -1,0 +1,2 @@
+# makineogrenme
+erdemsahıngoz
